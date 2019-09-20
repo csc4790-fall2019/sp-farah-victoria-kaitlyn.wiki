@@ -1,4 +1,5 @@
 September 20
+
 For this week, I tested a variety of different coupons into the Python OCR program. I created a list of keywords that precede dates, such as "Only", "Valid through", "Expires." This will be helpful when we get into storing our coupons in the database and placing the coupons on the right date in the calendar view of our web app. We ran into issues with React as no one in our group has a lot of experience with this library, but we have found some tutorials that have been helpful. We will continue working on our Python program and getting a basic calendar view with React for our presentation next Thursday. 
 
 

@@ -2,7 +2,7 @@ September 27
 
 This week I created a calendar web app with React that will be a crucial part of our project in the upcoming sprints. The calendar as of now is only for the year 2019, but we hope to add more features (like more years, formatting, etc.) as the weeks progress. One feature that I will work on this week regarding React is having a button that will allow a user to upload an image. 
 
-I also made our OCR python program recognize and identify the store name and expiration date for three different styles of coupons (coupons that have the expiration date preceded by VALID, from, and Expires). Since the recognition is not always accurate, I added a manual check to make sure the information is correct. I will add more keywords that will allow more coupons to be stored and continue testing different coupons over the upcoming weeks.  
+I also made our OCR python program recognize and identify the store name and expiration date for three different styles of coupons (coupons that have the expiration date preceded by VALID, from, and Expires). Since the recognition is not always accurate, I added a feature where the user can check the information returned and make any changes that are needed if the recognition was not accurate. I will add more keywords that will allow more coupons to be stored and continue testing different coupons over the upcoming weeks.  
 
 Our main focus for sprint 2 is to start working on our database and storing our images of the coupons. This will be the most difficult part of our project, because we do not remember much from our Database class and will have to research more about using MySQL with images.  
 

@@ -1,4 +1,4 @@
-September 26 
+September 27
 
 This week I created a calendar web app with React that will be a crucial part of our project in the upcoming sprints. The calendar as of now is only for the year 2019, but we hope to add more features (like more years, formatting, etc.) as the weeks progress. One feature that I will work on this week regarding React is having a button that will allow a user to upload an image. 
 

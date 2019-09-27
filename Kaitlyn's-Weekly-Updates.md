@@ -1,4 +1,4 @@
-September 27
+**September 27**
 
 This week I created a calendar web app with React that will be a crucial part of our project in the upcoming sprints. The calendar as of now is only for the year 2019, but we hope to add more features (like more years, formatting, etc.) as the weeks progress. One feature that I will work on this week regarding React is having a button that will allow a user to upload an image. 
 
@@ -6,12 +6,12 @@ I also made our OCR python program recognize and identify the store name and exp
 
 Our main focus for sprint 2 is to start working on our database and storing our images of the coupons. This will be the most difficult part of our project, because we do not remember much from our Database class and will have to research more about using MySQL with images.  
 
-September 20
+**September 20**
 
 For this week, I tested a variety of different coupons into the Python OCR program. I created a list of keywords that precede dates, such as "Only", "Valid through", "Expires." This will be helpful when we get into storing our coupons in the database and placing the coupons on the right date in the calendar view of our web app. We ran into issues with React as no one in our group has a lot of experience with this library, but we have found some tutorials that have been helpful. We will continue working on our Python program and getting a basic calendar view with React for our presentation next Thursday. 
 
 
-September 12
+**September 12**
 
 This week was focused on downloading the appropriate libraries for optical character recognition in Python and researching how Python, MySQL, and React work together. As of now, I have created a basic Python program that is able to read the text embedded in images of coupons. This is a major aspect of our project, but we still need to figure out how to identify the different parts of the text (expiration date, store name, discount amount) and the best way to store the text and images in our MySQL database.   
 

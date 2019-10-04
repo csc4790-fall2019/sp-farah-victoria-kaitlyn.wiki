@@ -1,6 +1,6 @@
 **October 3**
 
-I have been working on creating an upload button on our React web app. I am planning on having this done by Sunday that way my groupmates and I can start creating a database that stores these images during our meetings. I will also add more keywords so that our OCR program can return valid expiration dates for more coupon types.
+I have been working on creating an upload button on our React web app. Once this is done we can start creating a database that stores these images during our meetings. I will also add more keywords so that our OCR program can return valid expiration dates for more coupon types.
 
 One problem that I have run into is most tutorials are using MongoDB and we have decided to use MySQL, so hopefully, we can find some websites that help us with the initial steps of creating a database with images. Getting this step is our main focus for the duration of Sprint 2.       
 

@@ -1,3 +1,8 @@
+**October 3**
+I have been working on creating an upload button on our React web app. I am planning on having this done by Sunday that way my groupmates and I can start creating a database that stores these images during our meetings. I will also add more keywords so that our OCR program can return valid expiration dates for more coupon types.
+
+One problem that I have run into is most tutorials are using MongoDB and we have decided to use MySQL, so hopefully, we can find some websites that help us with the initial steps of creating a database with images. Getting this step is our main focus for the duration of Sprint 2.       
+
 **September 27**
 
 This week I created a calendar web app with React that will be a crucial part of our project in the upcoming sprints. The calendar as of now is only for the year 2019, but we hope to add more features (like more years, formatting, etc.) as the weeks progress. One feature that I will work on this week regarding React is having a button that will allow a user to upload an image. 

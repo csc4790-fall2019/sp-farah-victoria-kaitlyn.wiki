@@ -1,4 +1,5 @@
 Week of October 4
+
 This week, more keywords were defined and organized from a variety of coupons including  the collected previous sets of coupons. SQL Server will be utilized to store images in a database for higher availability and security for maintaining the items for our web application. I researched aspects such as loading, reading, and retrieving images to and from a SQL Server and found tutorials on the following which will be focused on in Sprint 2. 
 
 Week for September 27th

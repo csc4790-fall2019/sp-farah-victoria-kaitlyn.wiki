@@ -1,3 +1,8 @@
+**October 12** 
+This week I finished setting up the coupon upload web page that allows users to browse for an image of a coupon. The web page shows the progress of the upload in a progress bar and this bar goes back to 0 after 10 seconds, allowing users to upload another image. Error messages will occur if there is a problem connecting to the server and the user clicks upload without selecting an image. Once a file is uploaded to the server, there is a "File Uploaded" display and the user can preview the photo below the browse bar.   
+
+
+
 **October 3**
 
 I have been working on creating an upload button on our React web app. Once this is done we can start creating a database that stores these images during our meetings. I will also add more keywords so that our OCR program can return valid expiration dates for more coupon types.

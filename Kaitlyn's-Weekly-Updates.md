@@ -2,6 +2,8 @@
 
 This week I finished setting up the coupon upload web page that allows users to browse for an image of a coupon. The web page shows the progress of the upload in a progress bar and this bar goes back to 0 after 10 seconds, allowing users to upload another image to the server I created using the Express framework. Error messages will occur if there is a problem connecting to the server or if the user clicks upload without selecting an image. Once a file is uploaded to the server, there is a "File Uploaded" display and the user can preview the image below the progress and browse bar.   
 
+I will continue working on solving the server issue and getting Flask and React to work together for the next week. This is the only problem/error as of now that we have encountered. 
+
 
 
 **October 3**

@@ -1,3 +1,11 @@
+**October 25**
+This week I added more keywords to our OCR program so that our program can recognize the expiration date and store name for various types of coupons. We went from having 3 keywords to 8. We also addressed the situation of if our OCR program fails to recognize any text. In this case, the user will be prompted to add the store name and expiration date manually. With all of the various coupons and keywords, the user has the option to review the information to make sure it is correct or change the information to fix any errors. 
+
+I also continued working on the image upload web page that allows users to browse for an image of a coupon and upload it to a server. We are still working on having our React files communicate with a Flask server, but we have made progress to fix our errors. We knew we would run into problems at this stage as this is new to us, so this is the only stage where we are having problems. 
+
+I also changed the formatting of our calendar web page. We hope to continue adding features to this page in the next sprint, such as a popup window that will appear when clicked on a specific date to showcase what is on that day. 
+
+
 **October 11** 
 
 This week I finished setting up the coupon upload web page that allows users to browse for an image of a coupon. The web page shows the progress of the upload in a progress bar and this bar goes back to 0 after 10 seconds, allowing users to upload another image to the server I created using the Express framework. Error messages will occur if there is a problem connecting to the server or if the user clicks upload without selecting an image. Once a file is uploaded to the server, there is a "File Uploaded" display and the user can preview the image below the progress and browse bar.   

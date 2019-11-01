@@ -1,3 +1,8 @@
+November 1
+
+This week I made it so that our OCR program returns the same format of the date for each type of coupon. I will continue working on the image upload and calendar pages this upcoming week. We are still working on our Flask and React error so that will be our main focus of this sprint. 
+
+
 **October 25**
 
 This week I added more keywords to our OCR program so that our program can recognize the expiration date and store name for various types of coupons. We went from having 3 keywords to 8. We also addressed the situation of if our OCR program fails to recognize any text. In this case, the user will be prompted to add the store name and expiration date manually. With all of the various coupons and keywords, the user has the option to review the information to make sure it is correct or change the information to fix any errors. Another thing I kept in mind when creating this program is the most common ways that users will upload images, i.e. from a mobile app, email, Groupon, an actual picture using a camera app, and the actual store site. Therefore, I took coupons with the working keywords to make sure the OCR program could recognize text from these different sources. 

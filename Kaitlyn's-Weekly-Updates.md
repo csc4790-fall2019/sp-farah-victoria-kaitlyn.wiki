@@ -1,4 +1,4 @@
-November 1
+**November 1**
 
 This week I made it so that our OCR program returns the same format of the date for each type of coupon. I will continue working on the image upload and calendar pages this upcoming week. We are still working on our Flask and React error so that will be our main focus of this sprint. 
 

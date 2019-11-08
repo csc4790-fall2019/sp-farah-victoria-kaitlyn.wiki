@@ -1,3 +1,8 @@
+**November 8**
+
+This week I redid our website completely using Python, Flask, HTML, and CSS. I made a new webpage that allows users to upload their images of coupons, be prompted to a successfully uploaded image page, and view them in a gallery type of format on a different page. I am working on implementing our React calendar webpage into this new site as well as the button that will allow users to prompt our OCR program. I ran into a ton of errors this past week so most of my time was spent on debugging, so next sprint's focus will be setting up the database. I am thinking of using SQLite for this.  
+
+
 **November 1**
 
 This week I made it so that our OCR program returns the same format of the date for each type of coupon. I will continue working on the image upload and calendar pages this upcoming week. We are still working on our Flask and React error so that will be our main focus of this sprint. 

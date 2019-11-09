@@ -1,4 +1,4 @@
-November 8
+**November 8**
 
 This week our goal was to try to resolve the Flask and React error that we were encountering. We decided to make a new webpage using HTML and CSS. Currently, the user is able to view these images in a gallery, but we are working on storing these in a calendar. Our main focus for the sprint review will be adding more features to our calendar and getting the OCR incorporated into our webpage. 
 

@@ -1,4 +1,4 @@
-Nov 1 
+Nov 8
 
 This week, we added more coupons to test for the percentage sign, for the same format of the date for each type of coupon, and also more design features to the calendar pages. Currently, we have still been working on our Flask and React error so that will a continued priority of this sprint.
 

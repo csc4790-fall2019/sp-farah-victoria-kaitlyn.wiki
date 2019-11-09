@@ -9,9 +9,7 @@ This week our goal was to try to resolve the Flask and React error that we were 
 
 **November 1**
 
-
-
-
+This week we did not make much progress in terms of getting the Flask and React issue resolved, but we were able to refine our OCR program even more which will be useful for the user as it will allow them to upload coupons much more easily and quickly.
 
 
 

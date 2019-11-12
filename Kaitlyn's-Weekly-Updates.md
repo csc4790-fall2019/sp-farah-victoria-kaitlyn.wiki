@@ -1,3 +1,9 @@
+**November 15**
+
+This past week I was able to upload images successfully to our webpage and upon submit, our OCR program runs and our webpage shows the users the specific expiration date, start date, and store name. I also created a webpage that has an input form if there is a problem with our OCR program. I came across an API that I implemented that allows users to add events to their already existing calendars like Google Calendar. I made it so that upon clicking the button the information is already uploaded into the text boxes of the add Event page so all the user has to do is click save. In preparation for our presentation, I took some time to work on our formatting of the webpage. 
+
+For the next sprint, we are going to incorporate a database (most likely SQLite) that will allow users to delete coupons after the expiration date or if they no longer want that coupon in their gallery. I also need to come up with a way to store the information we receive from the user to allow them to add these coupons to the calendar. These are the problems we will face next sprint.   
+
 **November 8**
 
 This week I redid our website completely using Python, Flask, HTML, and CSS. I made a new webpage that allows users to upload their images of coupons, be prompted to a successfully uploaded image page, and view them in a gallery type of format on a different page. I am working on the button that will allow users to prompt our OCR program and I am also working on storing these images within a user's already existing calendar (Google Calendar,ical,yahoo calendar, etc...). I ran into a ton of errors this past week so most of my time was spent on debugging and I hope to add more features in the days leading up to our sprint review on Thursday.

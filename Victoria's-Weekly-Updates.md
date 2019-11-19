@@ -1,3 +1,12 @@
+**November 15**
+
+This week we implemented the API that allows users to store coupons on an existing calendar. The OCR extracts the coupon information and then automatically adds the expiration dates in a new calendar event. We also worked on the website formatting, but will continue to work on the overall aesthetics. In the next sprint, we will also work on adding the names of the coupons onto the gallery page so that users can more easily search for a specific coupon. We will also be using SQLite to store coupons in order for the user to eventually delete them if they have already expired.
+
+
+
+
+
+
 **November 8**
 
 This week our goal was to try to resolve the Flask and React error that we were encountering. We decided to make a new webpage using HTML and CSS. Currently, the user is able to view these images in a gallery, but we are working on storing these in a calendar. Our main focus for the sprint review will be adding more features to our calendar and getting the OCR incorporated into our webpage. 

@@ -1,6 +1,9 @@
 Nov 22 
+
 This week we finalized some more coupons for special cases in which the background text and logo either merged together or our OCR simply would not extract the text from the dates or keywords. This week we also worked on both the final presentation and the poster for our project. Current ongoing issues include using SQL Lite database which we are working to resolve going into the next sprint as well. 
+
 Nov 15 
+
 This past week we looked into an API that would allow users to add events to their own Google calendars and we continued adding features based on the formatting of the web page. This includes changing the overall aesthetic of the gallery display and also looked into incorporating a SQLite database which will store the images and the extracted text from the OCR. This will be included so that we can give the users to delete coupons after the expiration date. We have also been searching for additional coupon examples that may not potentially work such as certain brands like Addidas in which the text is not retrieved from the background either. 
 
 Nov 8

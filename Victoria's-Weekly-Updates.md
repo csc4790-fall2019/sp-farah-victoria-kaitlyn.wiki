@@ -1,6 +1,6 @@
 **November 22**
 
-This week we worked on our lightning talk slides as well as our poster for the final presentation. We also worked on the website aesthetic as well as figuring out how to present a message to the user when a coupon that they upload has expired.    
+This week we worked on our lightning talk slides as well as our poster for the final presentation. We also worked on the website aesthetic as well as figuring out how to present a message to the user when a coupon that they upload has expired. We hope to incorporate SQLite in this next sprint, but we are unsure if we will have this done by the final.      
 
 
 

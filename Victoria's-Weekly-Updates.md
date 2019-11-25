@@ -1,3 +1,9 @@
+**November 22**
+
+This week we worked on our lightning talk slides as well as our poster for the final presentation. We also worked on the website aesthetic as well as figuring out how to present a message to the user when a coupon that they upload has expired.    
+
+
+
 **November 15**
 
 This week we implemented the API that allows users to store coupons on an existing calendar. The OCR extracts the coupon information and then automatically adds the expiration dates in a new calendar event. We also worked on the website formatting, but will continue to work on the overall aesthetics. In the next sprint, we will also work on adding the names of the coupons onto the gallery page so that users can more easily search for a specific coupon. We will also be using SQLite to store coupons in order for the user to eventually delete them if they have already expired.

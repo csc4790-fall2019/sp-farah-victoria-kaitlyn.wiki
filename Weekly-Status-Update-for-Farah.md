@@ -1,5 +1,7 @@
 Nov 29 
+
 This week, we focused on finishing touches on our presentation slides and also revised what we were going to present. The pixels on our images were also slightly blurry for our poster and we were working on fixing the dimensions for that. The remaining back-end work with SQL Lite will be the goal for the last sprint. 
+
 Nov 22 
 
 This week we finalized some more coupons for special cases in which the background text and logo either merged together or our OCR simply would not extract the text from the dates or keywords. This week we also worked on both the final presentation and the poster for our project. Current ongoing issues include using SQL Lite database which we are working to resolve going into the next sprint as well. 

@@ -1,4 +1,5 @@
 **December 6**
+
 This week we prepared for our presentations. We hope to add a few features like notifying the user that a coupon is expired and we also are going to clean up our webpages to make them more appealing. 
 
 

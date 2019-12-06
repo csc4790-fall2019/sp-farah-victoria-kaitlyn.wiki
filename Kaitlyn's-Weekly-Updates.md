@@ -1,3 +1,7 @@
+**December 6**
+This week we prepared for our presentations. We hope to add a few features like notifying the user that a coupon is expired and we also are going to clean up our webpages to make them more appealing. 
+
+
 **November 22**
 
 This week I worked on the gallery page of our website and researched how to notify users that they are uploading an already expired coupon. We also worked on our presentation and poster this week. The only problem I can see us having is incorporating our SQLite database by the time of our final presentations. 

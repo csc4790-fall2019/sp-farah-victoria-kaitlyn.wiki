@@ -1,3 +1,7 @@
+December 6 
+
+This week we mainly focused on revising and practicing for our final presentations including running trial demos for coupons. We also are working on fixing some aesthetics of our website and editing the visuals for our features. 
+
 Nov 29 
 
 This week, we focused on finishing touches on our presentation slides and also revised what we were going to present. The pixels on our images were also slightly blurry for our poster and we were working on fixing the dimensions for that. The remaining back-end work with SQL Lite will be the goal for the last sprint. 
